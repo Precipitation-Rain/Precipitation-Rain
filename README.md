@@ -1,48 +1,54 @@
 <h1 align="center">Hey, I'm Rajvardhan Shewale 👋</h1>
 
 <p align="center">
-  <b>Data Analyst · ML Engineer · Final-Year CSE (AI & ML) @ Rajarambapu Institute of Technology</b><br/>
-  <i>I build end-to-end data products — from raw datasets to deployed, interactive applications.</i>
+  <b>Data Analyst · Data Scientist · ML & GenAI Developer</b><br/>
+  Final-Year CSE (AI & ML) @ Rajarambapu Institute of Technology<br/>
+  <i>I build end-to-end data products, from raw datasets to deployed applications.</i>
 </p>
 
 <p align="center">
-  <!-- Core Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-  <!-- Data -->
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black"/>
-  <!-- Viz -->
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat"/>
-  <img src="https://img.shields.io/badge/Seaborn-4c8cbf?style=flat"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white"/>
-  <!-- ML -->
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-189ABE?style=flat"/>
-  <!-- Deployment -->
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Groq%20API-00A67E?style=flat"/>
-  <!-- DevOps -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding beside a data dashboard" width="420"/>
+</p>
+
+<p align="center">
+  <!-- Languages -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL"/>
+  <!-- Data analysis -->
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat" alt="Excel"/>
+  <!-- Visualisation -->
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly"/>
+  <img src="https://img.shields.io/badge/Power%20BI-C99700?style=flat" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat" alt="Tableau"/>
+  <br/>
+  <!-- AI and ML -->
+  <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/NLP-6A5ACD?style=flat" alt="NLP"/>
+  <!-- GenAI -->
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat" alt="LangSmith"/>
 </p>
 
 ---
 
 ## 🙋‍♂️ About Me
 
-I'm a Final-year CS (AI & ML) student who builds data products end-to-end — not just notebooks. My projects go from raw data ingestion to deployed Streamlit apps with real databases, custom ML scoring systems, and LLM-powered interfaces.
+I'm a final-year CSE (AI & ML) student who likes taking a project all the way: collecting and cleaning the data, finding the insights, building the model, and shipping a deployed app people can use.
 
-- 📍 Rajarambapu Institute of Technology, Sangli, Maharashtra
-- 🔨 Built: analytics dashboards, an ML-based health risk predictor, a pharmacovigilance signal detection pipeline, and a privacy intelligence platform with an AI chatbot
-- 💡 I work with Python, SQL, Streamlit, DuckDB, XGBoost, Docker, and Groq API
-- 📊 Actively practising SQL and DSA daily for Data Analyst / Data Scientist roles
-- 🤝 Open to **internships and entry-level DA / DS / ML Engineer roles**
-- 💬 Ask me about EDA, data visualization, Streamlit deployment, or anything Python
+- 🔨 **Built:** analytics dashboards, a health risk predictor, a drug-safety signal detection pipeline, and a multi-agent AI research assistant
+- 📊 **Data analysis:** Python, SQL, NumPy, Pandas and Excel for cleaning, EDA and reporting
+- 📈 **Visualisation:** Power BI, Tableau, Plotly, Seaborn and Matplotlib
+- 🤖 **AI & ML:** Machine Learning, Deep Learning, NLP, LangChain, LangGraph and LangSmith
+- 🎯 **Practising:** SQL and DSA every day
+- 🤝 **Open to:** internships and entry-level Data Analyst, Data Scientist and ML Engineer roles
+- 💬 **Ask me about:** EDA, dashboards, machine learning, GenAI apps, or anything Python
+- 📍 **Based in:** Sangli, Maharashtra, India
 
 ---
 
@@ -51,111 +57,115 @@ I'm a Final-year CS (AI & ML) student who builds data products end-to-end — no
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>✈️ Airlines Flight Price Dashboard</h3>
-      <p>Multi-page Streamlit app connected live to a MySQL database. 6 analytical pages — price analysis, route comparison, airline benchmarking, time patterns — driven by dynamic SQL queries at runtime. Includes a normalized radar chart comparing airlines across 6 metrics.</p>
+      <h3>🚗 US Road Accidents: EDA at Scale</h3>
+      <p>Cleaned and analysed 7.7 million US accident records (2016–2023) across 46 columns. Covers severity, location, time of day and weather. About 80% of accidents were Severity 2, and 10 states accounted for 68% of all records.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
+        <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib"/>
+        <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat" alt="Seaborn"/>
+        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly"/>
       </p>
-      <a href="https://github.com/Precipitation-Rain/Python-SQL-Dashboard">
-        <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white"/>
-      </a>
+      <a href="https://github.com/Precipitation-Rain/US-Accidents-Case-Study"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="View repo"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 PrivacyLens — Privacy Intelligence Dashboard</h3>
-      <p>End-to-end privacy risk scoring platform built on WhoTracks.me data (~10K websites). Custom scoring formula using tracker geometry (script × XHR interaction terms), DuckDB for fast querying, 30+ Plotly charts, and a floating AI chatbot powered by Groq (LLaMA).</p>
+      <h3>💰 FinSight: Finance Analytics Dashboard</h3>
+      <p>8-page Power BI dashboard built on 50K bank transactions and 5,000 customers. Uses Pandas for RFM customer segmentation, which showed that the top 28% of active customers generated 52% of total spend.</p>
       <p>
-        <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Groq%20API-00A67E?style=flat"/>
-        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Power%20BI-C99700?style=flat" alt="Power BI"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
       </p>
-      <a href="https://github.com/Precipitation-Rain/PrivacyLens">
-        <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white"/>
-      </a>
+      <a href="https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="View repo"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚗 US Road Accidents — EDA at Scale</h3>
-      <p>Exploratory analysis of 7.7 million US accident records (2016–2023) across 46 features. Structured as a multi-stage pipeline: raw inspection → data quality audit → full EDA → Kaggle-ready notebook. Covers geographic clustering, time-of-day patterns, severity distribution, and weather correlation.</p>
+      <h3>🧠 Research Desk: Multi-Agent Research System</h3>
+      <p>Give it a topic and get a reviewed report. A four-step AI pipeline searches the web, reads the best source, writes the report, and has a critic review it. Handles model token limits with automatic retries.</p>
       <p>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat"/>
-        <img src="https://img.shields.io/badge/Seaborn-4c8cbf?style=flat"/>
-        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain"/>
+        <img src="https://img.shields.io/badge/AI%20Agents-6A5ACD?style=flat" alt="AI Agents"/>
       </p>
-      <a href="https://github.com/Precipitation-Rain/US-Accidents-Case-Study">
-        <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white"/>
-      </a>
+      <a href="https://github.com/Precipitation-Rain/Multi-Agent-Research-System"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="View repo"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>💊 Adverse Event Ranking System</h3>
-      <p>Pharmacovigilance signal detection pipeline modelled on how drug regulators (e.g. FDA FAERS) identify safety signals. Ingests drug-adverse event report pairs, computes disproportionality scores, ranks all drug-event combinations by signal strength, and visualises findings in a Streamlit dashboard.</p>
+      <p>Drug-safety signal detection on real FDA reports. Merges four source files into 1.3M unique drug–reaction reports, then scores and ranks 388K drug–reaction pairs by novelty, severity and report volume, with a dashboard for review.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Domain-Healthcare-teal?style=flat"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL"/>
       </p>
-      <a href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System">
-        <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white"/>
-      </a>
+      <a href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="View repo"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 PrivacyLens: Privacy Intelligence Dashboard</h3>
+      <p>Search a website and get a 0–100 privacy risk score based on WhoTracks.me tracking data. Includes a custom scoring formula, interactive charts, category comparisons, and an AI chatbot that explains each score in plain language.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
+        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly"/>
+        <img src="https://img.shields.io/badge/LLM%20Chatbot-00A67E?style=flat" alt="LLM chatbot"/>
+      </p>
+      <a href="https://github.com/Precipitation-Rain/Privacy-Data-Exposer"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="View repo"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✈️ Airlines Flight Price Dashboard</h3>
+      <p>Multi-page dashboard connected to a MySQL database. Compares prices, routes, airlines and travel times using dynamic SQL queries, with a radar chart for benchmarking airlines side by side.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL"/>
+        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly"/>
+      </p>
+      <a href="https://github.com/Precipitation-Rain/Python-SQL-Dashboard"><img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="View repo"/></a>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Full Tech Stack
+## 🛠️ Tech Stack
 
-| Category | Tools |
+| Category | Skills |
 |---|---|
 | **Languages** | Python, SQL |
-| **Data & EDA** | Pandas, NumPy, DuckDB, Statistics |
-| **Visualisation** | Matplotlib, Seaborn, Plotly, Power BI, Tableau |
-| **Machine Learning** | Scikit-learn, XGBoost, NLP (TF-IDF, Naive Bayes) |
-| **Deployment** | Streamlit, Docker, REST APIs, Groq API |
-| **Dev Tools** | Git, GitHub, Jupyter, VS Code |
+| **Data Analysis** | NumPy, Pandas, Excel, EDA, Statistics |
+| **Visualisation & BI** | Power BI, Tableau, Plotly, Seaborn, Matplotlib |
+| **Machine Learning** | Scikit-learn, XGBoost, NLP |
+| **Deep Learning** | PyTorch, CNNs |
+| **Generative AI** | LangChain, LangGraph, LangSmith, RAG, AI Agents |
+| **Databases** | MySQL, DuckDB |
+| **Tools** | Git, GitHub, Docker, Jupyter, VS Code |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Precipitation-Rain&show_icons=true&theme=default&hide_border=true&count_private=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Precipitation-Rain&layout=compact&theme=default&hide_border=true" width="40%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Precipitation-Rain&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Precipitation-Rain&layout=compact&theme=default&hide_border=true" alt="Top languages" width="40%"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Precipitation-Rain&theme=default&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com/?user=Precipitation-Rain&theme=default&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p>
-  <a href="https://www.linkedin.com/in/rajvardhanshewale/">
-    <img src="https://img.shields.io/badge/LinkedIn-Rajvardhan%20Shewale-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajvardhanshewale/"><img src="https://img.shields.io/badge/LinkedIn-Rajvardhan%20Shewale-0A66C2?style=flat" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://www.kaggle.com/shambhushewale">
-    <img src="https://img.shields.io/badge/Kaggle-shambhushewale-20BEFF?style=flat&logo=kaggle&logoColor=white"/>
-  </a>
+  <a href="https://www.kaggle.com/shambhushewale"><img src="https://img.shields.io/badge/Kaggle-shambhushewale-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   &nbsp;
-  <a href="https://sites.google.com/view/rajvardhanshewale1771/home">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-4285F4?style=flat&logo=google&logoColor=white"/>
-  </a>
+  <a href="https://sites.google.com/view/rajvardhanshewale1771/home"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-4285F4?style=flat&logo=google&logoColor=white" alt="Portfolio"/></a>
   &nbsp;
-  <a href="mailto:rajvardhanshewale1200@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="mailto:rajvardhanshewale1200@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
-
 <p align="center">
-  ⭐ If any project helped you or sparked an idea — a star means a lot!
+  ⭐ If any project helped you or sparked an idea, a star means a lot!
 </p>
