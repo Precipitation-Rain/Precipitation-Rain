@@ -1,8 +1,8 @@
 <h1 align="center">Hey, I'm Rajvardhan Shewale 👋</h1>
 
 <p align="center">
-  <b>Data Analyst · Data Scientist · ML & GenAI Developer</b><br/>
-  Final-Year CSE (AI & ML) @ Rajarambapu Institute of Technology<br/>
+  <b>Final-Year CSE (AI & ML) @ Rajarambapu Institute of Technology</b><br/>
+  <b>CGPA: 9.20</b><br/>
   <i>I build end-to-end data products, from raw datasets to deployed applications.</i>
 </p>
 
@@ -41,14 +41,18 @@
 
 I'm a final-year CSE (AI & ML) student who likes taking a project all the way: collecting and cleaning the data, finding the insights, building the model, and shipping a deployed app people can use.
 
-- 🔨 **Built:** analytics dashboards, a health risk predictor, a drug-safety signal detection pipeline, and a multi-agent AI research assistant
-- 📊 **Data analysis:** Python, SQL, NumPy, Pandas and Excel for cleaning, EDA and reporting
-- 📈 **Visualisation:** Power BI, Tableau, Plotly, Seaborn and Matplotlib
-- 🤖 **AI & ML:** Machine Learning, Deep Learning, NLP, LangChain, LangGraph and LangSmith
-- 🎯 **Practising:** SQL and DSA every day
-- 🤝 **Open to:** internships and entry-level Data Analyst, Data Scientist and ML Engineer roles
-- 💬 **Ask me about:** EDA, dashboards, machine learning, GenAI apps, or anything Python
-- 📍 **Based in:** Sangli, Maharashtra, India
+🎯 **Open to internships and entry-level roles:** Data Scientist · AI Engineer · Data Analyst
+
+### ⚡ Highlights
+
+- 🚗 **Cleaned and analysed [7.7M US accident records](https://github.com/Precipitation-Rain/US-Accidents-Case-Study)** across 46 columns, and found that just 10 states account for 68% of accidents
+- 🗽 **Cleaned [21.7M NYC 311 service requests](https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study)** across 41 columns, fixing missing values, invalid entries and inconsistent text
+- 💊 **Turned [3.8M rows of FDA drug-safety data](https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System)** into a ranked list of 388K drug–reaction pairs
+- 📊 **Built an [8-page Power BI dashboard](https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard)** on 50K bank transactions, showing that 28% of active customers drive 52% of total spend
+- 🤖 **Designed a [multi-agent architecture](https://github.com/Precipitation-Rain/Multi-Agent-Research-System)** that searches the web, reads sources, writes a report and critiques its own work
+- 🔀 **Built a [RAG chatbot](https://github.com/Precipitation-Rain/Agentic-AI)** that classifies each question and routes it to the right knowledge source
+- 🧠 **Trained a [mental health score predictor](https://github.com/Precipitation-Rain/Metal-Health-Predictor)** that reached an R² of 0.88 on unseen test data
+- 🖼️ **Fine-tuned a [ResNet18 deep learning model](https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection)** to detect AI-generated food images
 
 ---
 
