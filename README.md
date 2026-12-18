@@ -6,9 +6,9 @@
   <i>I build end-to-end data products, from raw datasets to deployed applications.</i>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding beside a data dashboard" width="420"/>
-</p>
+</p> -->
 
 <p align="center">
   <!-- Languages -->
